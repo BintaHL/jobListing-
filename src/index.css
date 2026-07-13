@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* large screen nav image*/
+/* .nav-desktop{
+    background-image: url("./assets/bg-header-desktop.svg");
+} */
+/* mobile nav image */
+/* .nav-mobile{
+    background-image: url("./assets/bg-header-mobile.svg");
+    background-color: #5da5a4;
+} */
+ .nav-mobile{
+    width: 100%;
+    height:32vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url("./assets/bg-header-mobile.svg");
+ }
+ @media (min-width: 768px){
+    .nav-mobile {
+    height:18vh;
+    background-image: url("./assets/bg-header-desktop.svg")
+    }
+ }
+ .card{
+    border-bottom: 4px solid red;
+ }
+
+ .card .mobile-filter-card{
+    display:none;
+ }
+ .card:first-child .mobile-filter-card{
+    display:block;
+ }

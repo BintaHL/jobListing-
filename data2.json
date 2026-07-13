@@ -1,0 +1,1439 @@
+{
+  "success": true,
+  "legal": "API Terms of Service: Please link back (with follow, and without nofollow!) to the URL on Rise and mention Rise as a source, so we get traffic back from your site. If you do not we'll have to suspend API access.",
+  "result": {
+    "count": 10000,
+    "jobs": [
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Dental Insurance",
+              "Health Savings Account (HSA)",
+              "Vision Insurance",
+              "Performance Bonus",
+              "Paid Holidays",
+              "Sabbatical",
+              "Medical Insurance",
+              "401K Matching",
+              "Paid Time-Off",
+              "Learning & Development",
+              "Maternity Leave",
+              "Paternity Leave",
+              "Mental Health Resources"
+            ],
+            "title": ""
+          },
+          "funding": "Other",
+          "companyName": "GoFundMe",
+          "values": {
+            "values": [
+              "Inclusive & Diverse",
+              "Diversity of Opinions",
+              "Collaboration over Competition",
+              "Growth & Learning",
+              "Transparent & Candid",
+              "Mission Driven",
+              "Social Impact Driven",
+              "Passion for Exploration"
+            ],
+            "title": ""
+          },
+          "rating": "4.4",
+          "evaluatedSize": "enterprise",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/62f648f1109e2b7bcbba4d66/photo.png",
+          "locationAddress": "Redwood City, CA, USA",
+          "badges": [
+            "Changemaker",
+            "Family Friendly",
+            "Global Citizen",
+            "Work&Life Balance"
+          ],
+          "teamSize": 500,
+          "_id": "62f648f1109e2b7bcbba4d66",
+          "locationCoordinates": {
+            "lon": -122.228141,
+            "lat": 37.4847955
+          },
+          "isClaimed": false,
+          "sector": "Internet & Web Services",
+          "slug": "gofundme"
+        },
+        "locationAddress": "Anywhere",
+        "title": "Renewals & Sales Support Specialist (Remote)",
+        "type": "Remote",
+        "url": "https://app.joinrise.co/jobs/gofundme-renewals-sales-support-specialist-remote-t23d",
+        "createdAt": "2025-07-03T17:30:54.528Z",
+        "locationCoordinates": null,
+        "department": "Sales & Business Development",
+        "seniority": "Entry Level",
+        "updatedAt": "2025-07-03T17:31:42.628Z",
+        "_id": "6866be4eddcc7a8b9c7c313d"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Dental Insurance",
+              "Vision Insurance",
+              "401K Matching",
+              "Maternity Leave",
+              "Paternity Leave",
+              "Flex-Friendly",
+              "Medical Insurance",
+              "Equity"
+            ],
+            "title": "Benefits at Brex"
+          },
+          "funding": "Beyond Series C",
+          "companyName": "Brex",
+          "values": {
+            "values": [
+              "Customer-Centric",
+              "Growth & Learning",
+              "Collaboration over Competition",
+              "Inclusive & Diverse",
+              "Rapid Growth"
+            ],
+            "title": ""
+          },
+          "rating": "4.8",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/62f60a87109e2b7bcbba48d6/logo-1675463427859.jpg",
+          "locationAddress": "San Francisco, CA",
+          "badges": [
+            "Diversity Champion",
+            "Flexible Culture",
+            "Future Maker",
+            "Innovator"
+          ],
+          "teamSize": 5000,
+          "_id": "62f60a87109e2b7bcbba48d6",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Financial Services",
+          "slug": "brex"
+        },
+        "locationAddress": "New York, NY, USA",
+        "title": "Lead, Social and Community",
+        "type": "On-Site",
+        "url": "https://app.joinrise.co/jobs/brex-lead-social-and-community-r2vn",
+        "createdAt": "2025-07-03T17:26:44.341Z",
+        "locationCoordinates": {
+          "lon": -74.0059728,
+          "lat": 40.7127753
+        },
+        "department": "Marketing",
+        "seniority": "Entry Level",
+        "updatedAt": "2025-07-03T17:31:52.457Z",
+        "_id": "6866bd54ddcc7a8b9c7c22b9"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Medical Insurance",
+              "Dental Insurance",
+              "Vision Insurance",
+              "Mental Health Resources",
+              "Life insurance",
+              "Disability Insurance",
+              "Health Savings Account (HSA)",
+              "Flexible Spending Account (FSA)",
+              "Conferences Stipend",
+              "Education Stipend",
+              "Learning & Development",
+              "Bias Training",
+              "Paid Time-Off",
+              "Maternity Leave",
+              "Equity",
+              "Work Visa Sponsorship"
+            ],
+            "title": ""
+          },
+          "funding": "Public",
+          "companyName": "Walmart",
+          "values": {
+            "values": [
+              "Inclusive & Diverse",
+              "Rise from Within",
+              "Mission Driven",
+              "Diversity of Opinions",
+              "Work/Life Harmony",
+              "Take Risks",
+              "Casual Dress Code",
+              "Startup Mindset",
+              "Emails over Meetings",
+              "Collaboration over Competition",
+              "Fast-Paced",
+              "Growth & Learning",
+              "Open Door Policy",
+              "Customer-Centric",
+              "Social Impact Driven",
+              "Passion for Exploration"
+            ],
+            "title": ""
+          },
+          "rating": "3.4",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/623fc01ef656e3f8533cf645/photo.png",
+          "locationAddress": "Bentonville, AR",
+          "teamSize": 10001,
+          "_id": "623fc01ef656e3f8533cf645",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "General Merchandise & Superstores",
+          "slug": "walmart"
+        },
+        "locationAddress": "Multiple Locations",
+        "title": "Online Orderfilling & Delivery",
+        "type": "On-Site",
+        "url": "https://app.joinrise.co/jobs/walmart-online-orderfilling-delivery-3hpn",
+        "createdAt": "2025-07-03T13:35:50.569Z",
+        "locationCoordinates": null,
+        "department": "Support",
+        "seniority": "Entry Level",
+        "updatedAt": "2025-07-03T17:13:22.010Z",
+        "_id": "686687362414e5fd70b4abab"
+      },
+      {
+        "owner": {
+          "funding": "Public",
+          "teamSize": null,
+          "companyName": "Fortune Brands",
+          "rating": "4.2",
+          "evaluatedSize": null,
+          "photo": "/avatar.jpg",
+          "_id": "670eb845ab5356bc4f34d09a",
+          "locationAddress": "",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "slug": "fortune-brands"
+        },
+        "locationAddress": "520 Lake Cook Rd, Deerfield, IL 60015, USA",
+        "title": "Customer Service Representative      ",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/fortune-brands-customer-service-representative-06g0",
+        "createdAt": "2025-06-30T16:11:34.686Z",
+        "skills_suggest": [
+          "Strong verbal and written communication skills.",
+          "Proficiency in Microsoft Office (Word, Excel, Outlook); Microsoft Teams is a plus.",
+          "Ability to multitask, prioritize, and manage time effectively.",
+          "Comfortable using multiple systems and adapting to new technologies.",
+          "Capable of handling sensitive or complex customer situations with empathy."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "A remote Customer Service Representative role at Fortune Brands, supporting smart home and luxury products across various brands.",
+          "keywords": [
+            "Customer Service",
+            "Remote",
+            "Smart Home",
+            "IoT",
+            "Order Management",
+            "Technical Support",
+            "ERP",
+            "B2B",
+            "B2C",
+            "Microsoft Office",
+            "Communication",
+            "Multitasking",
+            "Empathy"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 35000,
+          "skillRequirements": [
+            "Strong verbal and written communication skills.",
+            "Proficiency in Microsoft Office (Word, Excel, Outlook); Microsoft Teams is a plus.",
+            "Ability to multitask, prioritize, and manage time effectively.",
+            "Comfortable using multiple systems and adapting to new technologies.",
+            "Capable of handling sensitive or complex customer situations with empathy."
+          ],
+          "salaryRangeMaxYearly": 45000
+        },
+        "locationCoordinates": {
+          "lon": -88.05692728486045,
+          "lat": 42.153751207836144
+        },
+        "department": "Customer Support",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-03T04:15:18.697Z",
+        "_id": "6862b7362414e5fd706ea1c2"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Medical Insurance",
+              "Dental Insurance",
+              "Mental Health Resources",
+              "Life insurance",
+              "Disability Insurance",
+              "Child Care stipend",
+              "Employee Resource Groups",
+              "Learning & Development"
+            ],
+            "title": ""
+          },
+          "funding": "Public",
+          "companyName": "American Express",
+          "values": {
+            "values": [
+              "Inclusive & Diverse",
+              "Empathetic",
+              "Collaboration over Competition",
+              "Growth & Learning",
+              "Transparent & Candid"
+            ],
+            "title": ""
+          },
+          "rating": "4.2",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/62f9f8eb109e2b7bcbba5935/photo.png",
+          "locationAddress": "New York, NY",
+          "badges": [
+            "Family Friendly",
+            "Office Vibes",
+            "Work&Life Balance",
+            "Rapid Growth"
+          ],
+          "teamSize": 10001,
+          "_id": "62f9f8eb109e2b7bcbba5935",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Financial Transaction Processing",
+          "slug": "american-express"
+        },
+        "locationAddress": "Los Angeles, California, United States",
+        "title": "Assistant Team Leader - Centurion Lounge LAX",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/american-express-assistant-team-leader-centurion-lounge-lax-cvy2",
+        "createdAt": "2025-06-30T12:13:50.202Z",
+        "skills_suggest": [
+          "Strong leadership and coaching skills.",
+          "Excellent customer service and conflict resolution abilities.",
+          "Ability to analyze performance metrics and drive business results.",
+          "Strong organizational and prioritization skills under pressure.",
+          "Effective written, verbal, and presentation communication."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Support leadership and drive exceptional member service as an Assistant Team Leader at American Express's Centurion Lounge in LAX.",
+          "keywords": [
+            "assistant team leader",
+            "customer service",
+            "leadership",
+            "coaching",
+            "mentorship",
+            "American Express",
+            "Centurion Lounge",
+            "travel",
+            "LAX",
+            "performance management",
+            "conflict resolution",
+            "team management",
+            "premium service"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Onsite",
+          "salaryRangeMinYearly": 55000,
+          "skillRequirements": [
+            "Strong leadership and coaching skills.",
+            "Excellent customer service and conflict resolution abilities.",
+            "Ability to analyze performance metrics and drive business results.",
+            "Strong organizational and prioritization skills under pressure.",
+            "Effective written, verbal, and presentation communication."
+          ],
+          "salaryRangeMaxYearly": 105000
+        },
+        "locationCoordinates": {
+          "lon": -118.3944,
+          "lat": 33.9794
+        },
+        "department": "Customer Support",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-06-30T17:02:57.645Z",
+        "_id": "68627f7e2414e5fd706b4d34"
+      },
+      {
+        "owner": {
+          "funding": "Growth",
+          "teamSize": null,
+          "companyName": "M3USA",
+          "rating": "4.2",
+          "evaluatedSize": null,
+          "photo": "/avatar.jpg",
+          "_id": "671174ce960756f6b5f07471",
+          "locationAddress": "",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "slug": "m3usa"
+        },
+        "locationAddress": "Fort Washington, PA, USA",
+        "title": "New Business Associate (Remote)",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/m3usa-new-business-associate-remote-3jv2",
+        "createdAt": "2025-06-30T07:57:05.758Z",
+        "skills_suggest": [
+          "Proficiency in social media campaign management for B2B audiences.",
+          "Exceptional copywriting and editing skills adaptable to various platforms.",
+          "Expert-level PowerPoint skills.",
+          "Graphic design skills using Adobe Creative Suite, Canva, or similar tools.",
+          "Ability to work independently and adapt quickly in a remote team environment."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "M3 USA is seeking a dynamic New Business Associate to lead targeted B2B marketing campaigns and drive high-quality lead generation in a remote capacity.",
+          "keywords": [
+            "B2B Marketing",
+            "Lead Generation",
+            "Social Media",
+            "Copywriting",
+            "Digital Healthcare",
+            "PowerPoint",
+            "Graphic Design",
+            "Remote",
+            "Salesforce",
+            "Healthcare Marketing"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 60000,
+          "skillRequirements": [
+            "Proficiency in social media campaign management for B2B audiences.",
+            "Exceptional copywriting and editing skills adaptable to various platforms.",
+            "Expert-level PowerPoint skills.",
+            "Graphic design skills using Adobe Creative Suite, Canva, or similar tools.",
+            "Ability to work independently and adapt quickly in a remote team environment."
+          ],
+          "salaryRangeMaxYearly": 90000
+        },
+        "locationCoordinates": {
+          "lon": -75.210095,
+          "lat": 40.1399717
+        },
+        "department": "Marketing",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-01T15:00:34.847Z",
+        "_id": "686243512414e5fd7069442d"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Medical Insurance",
+              "Dental Insurance",
+              "Vision Insurance",
+              "Mental Health Resources",
+              "Life insurance",
+              "Disability Insurance",
+              "Health Savings Account (HSA)",
+              "Flexible Spending Account (FSA)",
+              "Education Stipend",
+              "Learning & Development",
+              "Bias Training",
+              "Performance Bonus"
+            ],
+            "title": ""
+          },
+          "funding": "Public",
+          "companyName": "HubSpot",
+          "values": {
+            "values": [
+              "Mission Driven",
+              "Customer-Centric",
+              "Transparent & Candid",
+              "Growth & Learning",
+              "Fast-Paced",
+              "Inclusive & Diverse",
+              "Work/Life Harmony",
+              "Rise from Within"
+            ],
+            "title": ""
+          },
+          "rating": "4.0",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/61098161efe4490a6b80e416/photo.png",
+          "locationAddress": "Cambridge, MA",
+          "badges": [
+            "Changemaker",
+            "Diversity Champion",
+            "Flexible Culture",
+            "Innovator",
+            "Future Unicorn"
+          ],
+          "teamSize": 5000,
+          "_id": "61098161efe4490a6b80e416",
+          "locationCoordinates": null,
+          "sector": "Computer Hardware Development",
+          "slug": "hubspot"
+        },
+        "locationAddress": "Remote - USA",
+        "title": "Technical Lead II",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/hubspot-technical-lead-ii-hp3d",
+        "createdAt": "2025-06-29T00:46:32.916Z",
+        "skills_suggest": [
+          "Experience with dependency managers, build orchestrators, compilers, or configuration managers.",
+          "Strong problem-solving skills in constraint satisfaction problems.",
+          "Familiarity with reverse proxies and distributed systems.",
+          "Proficiency with Java and microservices architecture.",
+          "Knowledge of open source technologies such as HBase, Kafka, Spark, Memcached, MySQL, and ElasticSearch."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Lead a small team as a Technical Lead II at HubSpot, driving technical excellence in machine learning and distributed systems within a remote setup.",
+          "keywords": [
+            "Technical Lead",
+            "Java",
+            "Distributed Systems",
+            "Machine Learning",
+            "Microservices",
+            "Dependency Manager",
+            "Event-driven Architecture",
+            "Team Leadership",
+            "Mentorship",
+            "On-call",
+            "Product Direction",
+            "HubSpot",
+            "Remote"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 191100,
+          "skillRequirements": [
+            "Experience with dependency managers, build orchestrators, compilers, or configuration managers.",
+            "Strong problem-solving skills in constraint satisfaction problems.",
+            "Familiarity with reverse proxies and distributed systems.",
+            "Proficiency with Java and microservices architecture.",
+            "Knowledge of open source technologies such as HBase, Kafka, Spark, Memcached, MySQL, and ElasticSearch."
+          ],
+          "salaryRangeMaxYearly": 305800
+        },
+        "locationCoordinates": null,
+        "department": "Software Engineering",
+        "seniority": "Senior Level",
+        "updatedAt": "2025-06-30T15:28:58.599Z",
+        "_id": "68608ce82414e5fd7056d4c3"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Private",
+          "teamSize": 5000,
+          "companyName": "Renaissance Learning",
+          "rating": "3.5",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/64cc14ffe587fe94aa1fdb2d/photo.png",
+          "_id": "64cc14ffe587fe94aa1fdb2d",
+          "locationAddress": "Wisconsin Rapids, WI",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Software Development",
+          "slug": "renaissance-learning"
+        },
+        "locationAddress": "Remote",
+        "title": "Employee Relations Manager",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/renaissance-learning-employee-relations-manager-6v53",
+        "createdAt": "2025-06-29T00:05:55.667Z",
+        "skills_suggest": [
+          "Deep knowledge of federal, state, and local labor and employment laws.",
+          "Experience managing complex workplace investigations independently.",
+          "Strong project management skills with ability to handle multiple stakeholders and deadlines.",
+          "Excellent written and verbal communication skills for influencing and building trust.",
+          "Discretion and confidentiality in handling sensitive employee issues."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Renaissance is looking for an experienced Employee Relations Manager to provide expert HR consultation and lead employee relations strategies and investigations in a fully remote role.",
+          "keywords": [
+            "Employee Relations",
+            "HR Manager",
+            "Workplace Investigations",
+            "Performance Management",
+            "HR Policy",
+            "Compliance",
+            "Labor Law",
+            "Remote",
+            "Global Mobility",
+            "HR Strategy"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 109500,
+          "skillRequirements": [
+            "Deep knowledge of federal, state, and local labor and employment laws.",
+            "Experience managing complex workplace investigations independently.",
+            "Strong project management skills with ability to handle multiple stakeholders and deadlines.",
+            "Excellent written and verbal communication skills for influencing and building trust.",
+            "Discretion and confidentiality in handling sensitive employee issues."
+          ],
+          "salaryRangeMaxYearly": 136900
+        },
+        "locationCoordinates": null,
+        "department": "Human Resources & Professional Acquisition",
+        "featuredCategory": "Not specified",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-06-30T15:15:27.573Z",
+        "_id": "686083632414e5fd70562036"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Other",
+          "companyName": "Learning A-Z",
+          "rating": 2.5,
+          "evaluatedSize": null,
+          "photo": "https://media.glassdoor.com/sqls/402098/learning-a-z-squareLogo-1622043672504.png",
+          "locationAddress": "Tucson, AZ",
+          "teamSize": 500,
+          "_id": "67f053e859b21e3cf6868c8e",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Primary & Secondary Schools",
+          "slug": "learning-a-z"
+        },
+        "locationAddress": "Remote",
+        "title": "Customer Service Representative - Full Time",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/learning-a-z-customer-service-representative-full-time-n3nq",
+        "createdAt": "2025-06-29T00:04:03.458Z",
+        "skills_suggest": [
+          "Proficient with Microsoft Office, Google Drive, Outlook and email systems",
+          "Strong verbal and written communication skills",
+          "Ability to multitask effectively in a fast-paced environment",
+          "Comfortable using internet-based tools and supporting users remotely",
+          "Familiarity with social media communication channels"
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Support Time4Learning customers as a full-time remote Customer Service Representative, providing assistance across phone, email, chat, and social media.",
+          "keywords": [
+            "Customer Service",
+            "Remote",
+            "Call Center",
+            "Homeschooling",
+            "Technical Support",
+            "Billing",
+            "Microsoft Office",
+            "Communication",
+            "Multi-tasking",
+            "Time4Learning"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 35000,
+          "skillRequirements": [
+            "Proficient with Microsoft Office, Google Drive, Outlook and email systems",
+            "Strong verbal and written communication skills",
+            "Ability to multitask effectively in a fast-paced environment",
+            "Comfortable using internet-based tools and supporting users remotely",
+            "Familiarity with social media communication channels"
+          ],
+          "salaryRangeMaxYearly": 45000
+        },
+        "locationCoordinates": null,
+        "department": "Customer Support",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-06-30T15:10:17.507Z",
+        "_id": "686082f32414e5fd70561c37"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Medical Insurance",
+              "Paid Time-Off",
+              "Maternity Leave",
+              "Mental Health Resources",
+              "Equity",
+              "Child Care stipend",
+              "Paternity Leave",
+              "WFH Reimbursements",
+              "Flex-Friendly",
+              "Dental Insurance",
+              "Vision Insurance",
+              "Life insurance",
+              "Health Savings Account (HSA)",
+              "Flexible Spending Account (FSA)",
+              "401K Matching",
+              "Military leave"
+            ],
+            "title": ""
+          },
+          "funding": "Public",
+          "companyName": "NVIDIA",
+          "values": {
+            "values": [
+              "Customer-Centric",
+              "Mission Driven",
+              "Inclusive & Diverse",
+              "Rise from Within",
+              "Diversity of Opinions",
+              "Work/Life Harmony",
+              "Growth & Learning",
+              "Transparent & Candid"
+            ],
+            "title": ""
+          },
+          "rating": "4.6",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/623742a79e5c8935c5088f67/photo.png",
+          "locationAddress": "Santa Clara, CA",
+          "badges": [
+            "Changemaker",
+            "Diversity Champion",
+            "Family Friendly",
+            "Global Citizen",
+            "Work&Life Balance"
+          ],
+          "teamSize": 10001,
+          "_id": "623742a79e5c8935c5088f67",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Computer Hardware Development",
+          "slug": "nvidia"
+        },
+        "locationAddress": "US, CA, Remote",
+        "title": "Senior Product Manager – AI for Retail",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/nvidia-senior-product-manager-ai-for-retail-e2dp",
+        "createdAt": "2025-06-27T18:26:12.203Z",
+        "skills_suggest": [
+          "Strong technical product leadership in AI, data science, or software development.",
+          "Expertise in generative AI, computer vision, and digital twin simulation.",
+          "Analytical skills to synthesize research, engineering, and market trends.",
+          "Excellent communication for technical and non-technical audiences.",
+          "Proven ability to manage multiple projects in dynamic environments."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Lead the development and market success of innovative AI products for retail industries at NVIDIA, a technology pioneer in AI and accelerated computing.",
+          "keywords": [
+            "Senior Product Manager",
+            "AI",
+            "Retail",
+            "CPG",
+            "QSR",
+            "Generative AI",
+            "Computer Vision",
+            "Digital Twin",
+            "NVIDIA",
+            "Product Leadership",
+            "Machine Learning",
+            "Remote"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 208000,
+          "skillRequirements": [
+            "Strong technical product leadership in AI, data science, or software development.",
+            "Expertise in generative AI, computer vision, and digital twin simulation.",
+            "Analytical skills to synthesize research, engineering, and market trends.",
+            "Excellent communication for technical and non-technical audiences.",
+            "Proven ability to manage multiple projects in dynamic environments."
+          ],
+          "salaryRangeMaxYearly": 379500
+        },
+        "locationCoordinates": null,
+        "department": "Product Management",
+        "seniority": "Senior Level",
+        "updatedAt": "2025-06-30T15:23:26.267Z",
+        "_id": "685ee2442414e5fd7038a067"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Growth",
+          "teamSize": null,
+          "companyName": "Angel Studios,",
+          "rating": "4.0",
+          "evaluatedSize": null,
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/65bdf638b1273727dddb2284/photo.png",
+          "_id": "65bdf638b1273727dddb2284",
+          "locationAddress": "Provo, UT",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "slug": "angel-studios"
+        },
+        "locationAddress": "US Remote",
+        "title": "Digital Account Manager",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/angel-studios-digital-account-manager-n8b5",
+        "createdAt": "2025-06-26T06:06:10.673Z",
+        "skills_suggest": [
+          "Deep familiarity with digital content distribution platforms including TVOD, SVOD, AVOD, linear, physical media, and non-theatrical markets",
+          "Proficiency with Excel, PowerPoint, Airtable, and Google Suite",
+          "Strong organizational habits with detail orientation",
+          "Excellent written and verbal communication skills",
+          "Ability to manage multiple internal and external relationships",
+          "Proactive problem-solving and customer-first mindset"
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Angel Studios is recruiting a Digital Account Manager to lead digital content distribution partnerships and revenue growth while working remotely from the Greater Los Angeles area.",
+          "keywords": [
+            "Digital Account Manager",
+            "Entertainment Distribution",
+            "TVOD",
+            "SVOD",
+            "AVOD",
+            "Linear TV",
+            "Physical Media",
+            "Remote Work",
+            "Partner Management",
+            "Content Distribution",
+            "Sales Strategy",
+            "Customer Relations",
+            "Los Angeles",
+            "Angel Studios"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 120000,
+          "skillRequirements": [
+            "Deep familiarity with digital content distribution platforms including TVOD, SVOD, AVOD, linear, physical media, and non-theatrical markets",
+            "Proficiency with Excel, PowerPoint, Airtable, and Google Suite",
+            "Strong organizational habits with detail orientation",
+            "Excellent written and verbal communication skills",
+            "Ability to manage multiple internal and external relationships",
+            "Proactive problem-solving and customer-first mindset"
+          ],
+          "salaryRangeMaxYearly": 165000
+        },
+        "locationCoordinates": null,
+        "department": "Account Management",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-06-30T15:33:41.285Z",
+        "_id": "685ce3522414e5fd7072cbe4"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Private",
+          "companyName": "PLAUD ai",
+          "rating": "4.5",
+          "evaluatedSize": null,
+          "photo": "https://api.getkoala.com/web/companies/plaud.ai/logo",
+          "locationAddress": "undefined, undefined, undefined",
+          "teamSize": 50,
+          "_id": "67aa4808c4236b9b58cc5114",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": null,
+          "slug": "plaud-ai"
+        },
+        "locationAddress": "San Francisco",
+        "title": "Customer Success Manager",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/plaud-ai-customer-success-manager-cnfe",
+        "createdAt": "2025-06-24T11:43:55.508Z",
+        "skills_suggest": [
+          "Customer success and account management expertise",
+          "Enterprise software implementation knowledge",
+          "Strong project management skills",
+          "Data-driven analytics approach",
+          "Excellent verbal and written communication",
+          "Presentation and stakeholder management",
+          "Problem-solving in complex organizational environments",
+          "Experience with CRM and customer success platforms"
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "PLAUD AI is looking for a Customer Success Manager to build lasting relationships with enterprise clients and drive the optimal use of their AI-driven productivity platforms.",
+          "keywords": [
+            "Customer Success",
+            "Account Management",
+            "Enterprise Software",
+            "CRM",
+            "AI Hardware",
+            "Project Management",
+            "Customer Retention",
+            "Data-driven",
+            "Stakeholder Management",
+            "Software Adoption"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Onsite",
+          "salaryRangeMinYearly": 80000,
+          "skillRequirements": [
+            "Customer success and account management expertise",
+            "Enterprise software implementation knowledge",
+            "Strong project management skills",
+            "Data-driven analytics approach",
+            "Excellent verbal and written communication",
+            "Presentation and stakeholder management",
+            "Problem-solving in complex organizational environments",
+            "Experience with CRM and customer success platforms"
+          ],
+          "salaryRangeMaxYearly": 120000
+        },
+        "locationCoordinates": {
+          "lon": -122.39103805867362,
+          "lat": 37.7805497
+        },
+        "department": "Customer Support",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-06-30T15:13:04.455Z",
+        "_id": "685a8f7b60c5f332d6bff998"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Public",
+          "teamSize": 10001,
+          "companyName": "Bristol Myers Squibb",
+          "rating": "3.8",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/64797104d16ec00586951a0f/photo.png",
+          "_id": "64797104d16ec00586951a0f",
+          "locationAddress": "New York, NY",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Biotech & Pharmaceuticals",
+          "slug": "bristol-myers-squibb"
+        },
+        "locationAddress": "Field - United States - US",
+        "title": "Director, Medical Engagement Lead (MEL), Neuropsychiatry",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/bristol-myers-squibb-director-medical-engagement-lead-mel-neuropsychiatry-vz9a",
+        "createdAt": "2025-07-04T10:01:05.232Z",
+        "skills_suggest": [
+          "Expertise in neuropsychiatry clinical practice and healthcare delivery models.",
+          "Strong knowledge of clinical trial design and regulatory compliance.",
+          "Excellent communication and presentation skills.",
+          "Ability to engage with global thought leaders effectively.",
+          "Strong analytical and strategic thinking skills."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Lead scientific engagement and strategy as the Medical Engagement Lead for Neuropsychiatry at Bristol Myers Squibb, driving peer-to-peer dialogue and advancing patient impact through innovative therapies.",
+          "keywords": [
+            "Neuropsychiatry",
+            "Medical Engagement Lead",
+            "Thought Leader",
+            "Clinical Strategy",
+            "Scientific Communication",
+            "Medical Affairs",
+            "Clinical Trials",
+            "Real-World Evidence",
+            "Pharmaceutical",
+            "Patient Centricity",
+            "Peer-to-Peer Engagement",
+            "Regulatory Compliance"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Remote",
+          "salaryRangeMinYearly": 270000,
+          "skillRequirements": [
+            "Expertise in neuropsychiatry clinical practice and healthcare delivery models.",
+            "Strong knowledge of clinical trial design and regulatory compliance.",
+            "Excellent communication and presentation skills.",
+            "Ability to engage with global thought leaders effectively.",
+            "Strong analytical and strategic thinking skills."
+          ],
+          "salaryRangeMaxYearly": 305000
+        },
+        "locationCoordinates": {
+          "lon": -86.750958,
+          "lat": 33.562374
+        },
+        "department": "Medical",
+        "seniority": "Director / Expert",
+        "updatedAt": "2025-07-04T10:01:05.232Z",
+        "_id": "6867a661a85a44d414794dc1"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Other",
+          "teamSize": 10000,
+          "companyName": "Santander",
+          "rating": "3.8",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/6482d0fed16ec005869698d9/photo.png",
+          "_id": "6482d0fed16ec005869698d9",
+          "locationAddress": "Boston, MA",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Banking & Lending",
+          "slug": "santander"
+        },
+        "locationAddress": "Providence",
+        "title": "Dealer Relationship Manager - Rhode Island",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/santander-dealer-relationship-manager-rhode-island-905c",
+        "createdAt": "2025-07-04T10:00:42.075Z",
+        "skills_suggest": [
+          "Strong communication, presentation, and negotiation skills.",
+          "Ability to build and maintain customer relationships through outbound calls and in-person visits.",
+          "Excellent problem-solving and time management capabilities.",
+          "Demonstrated capability to influence key stakeholders effectively.",
+          "Confidentiality and dispute resolution skills."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Santander seeks a Dealer Relationship Manager in Providence, RI to cultivate strong dealer partnerships and deliver exceptional client service within the auto finance sector.",
+          "keywords": [
+            "Dealer Relationship Manager",
+            "Auto Finance",
+            "Client Relations",
+            "Account Management",
+            "Sales",
+            "Customer Service",
+            "Negotiation",
+            "Loan Process",
+            "Dealer Sales",
+            "Relationship Management",
+            "Stakeholder Engagement",
+            "Portfolio Management",
+            "Risk Mitigation"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Onsite",
+          "salaryRangeMinYearly": 54375,
+          "skillRequirements": [
+            "Strong communication, presentation, and negotiation skills.",
+            "Ability to build and maintain customer relationships through outbound calls and in-person visits.",
+            "Excellent problem-solving and time management capabilities.",
+            "Demonstrated capability to influence key stakeholders effectively.",
+            "Confidentiality and dispute resolution skills."
+          ],
+          "salaryRangeMaxYearly": 92500
+        },
+        "locationCoordinates": {
+          "lon": -71.4128343,
+          "lat": 41.8239891
+        },
+        "department": "Sales & Business Development",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-04T10:00:42.075Z",
+        "_id": "6867a64aa85a44d41479376e"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Nonprofit",
+          "teamSize": 10001,
+          "companyName": "Presbyterian Healthcare Services",
+          "rating": "3.7",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/6484056bd16ec0058696efd0/photo.png",
+          "_id": "6484056bd16ec0058696efd0",
+          "locationAddress": "Albuquerque, NM",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Health Care Services & Hospitals",
+          "slug": "presbyterian-healthcare-services"
+        },
+        "locationAddress": "Clovis",
+        "title": "RN - Medical / Surgical - Sign on Bonus $15,000!",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/presbyterian-healthcare-services-rn-medical-surgical-sign-on-bonus-15000-2azj",
+        "createdAt": "2025-07-04T09:59:06.472Z",
+        "skills_suggest": [
+          "Proficient in medical-surgical nursing procedures and patient care.",
+          "Strong prioritization and time management skills.",
+          "Ability to work independently and collaboratively in clinical settings.",
+          "Competency using hospital safety and communication tools like Strongline Staff Safety."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Provide compassionate, high-quality medical-surgical nursing care at Plains Regional Medical Center, supported by a robust wellness program and competitive benefits.",
+          "keywords": [
+            "RN",
+            "Medical Surgical",
+            "Nursing",
+            "BLS",
+            "MedSurg",
+            "Patient Care",
+            "Full-time",
+            "Night Shift",
+            "New Mexico",
+            "Healthcare",
+            "Nonprofit",
+            "Wellness",
+            "Sign-on Bonus"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Onsite",
+          "salaryRangeMinYearly": 62400,
+          "skillRequirements": [
+            "Proficient in medical-surgical nursing procedures and patient care.",
+            "Strong prioritization and time management skills.",
+            "Ability to work independently and collaboratively in clinical settings.",
+            "Competency using hospital safety and communication tools like Strongline Staff Safety."
+          ],
+          "salaryRangeMaxYearly": 106080
+        },
+        "locationCoordinates": {
+          "lon": -103.23366776703482,
+          "lat": 34.42059485
+        },
+        "department": "Other",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-04T09:59:06.472Z",
+        "_id": "6867a5eaa85a44d41478da26"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [
+              "Medical Insurance",
+              "Dental Insurance",
+              "Vision Insurance",
+              "Mental Health Resources",
+              "Life insurance",
+              "Disability Insurance",
+              "Health Savings Account (HSA)",
+              "Flexible Spending Account (FSA)",
+              "Conferences Stipend",
+              "Paid Time-Off",
+              "Maternity Leave",
+              "Equity"
+            ],
+            "title": ""
+          },
+          "funding": "Public",
+          "companyName": "ServiceNow",
+          "values": {
+            "values": [
+              "Inclusive & Diverse",
+              "Mission Driven",
+              "Rise from Within",
+              "Diversity of Opinions",
+              "Work/Life Harmony",
+              "Empathetic",
+              "Feedback Forward",
+              "Take Risks",
+              "Collaboration over Competition"
+            ],
+            "title": ""
+          },
+          "rating": "4.5",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/6439d624d1ff6fa1c445a857/photo.png",
+          "locationAddress": "Santa Clara, CA",
+          "teamSize": 10001,
+          "_id": "6439d624d1ff6fa1c445a857",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Enterprise Software & Network Solutions",
+          "slug": "servicenow"
+        },
+        "locationAddress": "Twelve01West 176 North Racine Ave Suite 500, Chicago, ILLINOIS, United States",
+        "title": "Solution Sales Executive",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/servicenow-solution-sales-executive-mqld",
+        "createdAt": "2025-07-04T09:56:17.018Z",
+        "skills_suggest": [
+          "Understanding of AI integration in work processes and decision-making.",
+          "Experience with solution sales and business sales processes.",
+          "Ability to develop and execute territory and account strategies.",
+          "Strong communication and coaching skills.",
+          "Capability to engage and collaborate with cross-functional teams."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Innovate enterprise sales at ServiceNow as a Solution Sales Executive driving digital transformation through specialty solutions.",
+          "keywords": [
+            "Solution Sales",
+            "AI Integration",
+            "Digital Transformation",
+            "Enterprise Sales",
+            "Account Planning",
+            "Territory Strategy",
+            "Coaching",
+            "Customer Engagement",
+            "ServiceNow",
+            "Specialty Solutions"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Hybrid",
+          "salaryRangeMinYearly": 111750,
+          "skillRequirements": [
+            "Understanding of AI integration in work processes and decision-making.",
+            "Experience with solution sales and business sales processes.",
+            "Ability to develop and execute territory and account strategies.",
+            "Strong communication and coaching skills.",
+            "Capability to engage and collaborate with cross-functional teams."
+          ],
+          "salaryRangeMaxYearly": 184400
+        },
+        "locationCoordinates": {
+          "lon": -87.656932,
+          "lat": 41.885206
+        },
+        "department": "Sales & Business Development",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-04T09:56:17.018Z",
+        "_id": "6867a541a85a44d414782024"
+      },
+      {
+        "owner": {
+          "funding": "Public",
+          "teamSize": null,
+          "companyName": "Monroe County, FL",
+          "rating": "4.2",
+          "evaluatedSize": null,
+          "photo": "/avatar.jpg",
+          "_id": "681a4205407ea69eb6416ba8",
+          "locationAddress": "",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "slug": "monroe-county-fl"
+        },
+        "locationAddress": "Key Largo, Fl",
+        "title": "Librarian",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/monroe-county-fl-librarian-9oyp",
+        "createdAt": "2025-07-04T09:55:20.231Z",
+        "skills_suggest": [
+          "Knowledge of library science principles and practices including cataloging and readers’ advisory.",
+          "Experience with public service management and customer satisfaction.",
+          "Proficiency in computer and network applications for library services.",
+          "Strong communication and human relations skills.",
+          "Ability to manage and oversee library staff effectively."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "A dedicated Librarian position available at Monroe County Library System to lead and manage diverse library services and community programs.",
+          "keywords": [
+            "Librarian",
+            "Library Science",
+            "MLS",
+            "Collection Development",
+            "Cataloging",
+            "Public Services",
+            "Community Outreach",
+            "Library Management",
+            "Programming",
+            "Adult Services",
+            "Youth Services",
+            "Staff Training",
+            "Monroe County",
+            "Florida"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Onsite",
+          "salaryRangeMinYearly": 62866,
+          "skillRequirements": [
+            "Knowledge of library science principles and practices including cataloging and readers’ advisory.",
+            "Experience with public service management and customer satisfaction.",
+            "Proficiency in computer and network applications for library services.",
+            "Strong communication and human relations skills.",
+            "Ability to manage and oversee library staff effectively."
+          ],
+          "salaryRangeMaxYearly": 100586
+        },
+        "locationCoordinates": {
+          "lon": -83.940457,
+          "lat": 33.033959
+        },
+        "department": "Education",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-04T09:55:20.231Z",
+        "_id": "6867a508a85a44d41477e49d"
+      },
+      {
+        "owner": {
+          "funding": "Nonprofit",
+          "teamSize": null,
+          "companyName": "Wellpath",
+          "rating": "4.2",
+          "evaluatedSize": null,
+          "photo": "/avatar.jpg",
+          "_id": "67e584bdea9af2b807369533",
+          "locationAddress": "",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "slug": "wellpath"
+        },
+        "locationAddress": "San Luis Obispo",
+        "title": "Health Services Administrator",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/wellpath-health-services-administrator-8kkt",
+        "createdAt": "2025-07-04T09:53:50.696Z",
+        "skills_suggest": [
+          "Strong management and leadership capabilities in healthcare administration.",
+          "Proficient in operations, planning, and organizational decision-making.",
+          "Ability to analyze budgets and contracts.",
+          "Knowledge of compliance with healthcare regulations and accreditation standards.",
+          "Effective communication and interpersonal skills for team collaboration."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Lead healthcare program management and ensure regulatory compliance as a Health Services Administrator in a compassionate, mission-driven organization serving underserved communities.",
+          "keywords": [
+            "Health Services Administrator",
+            "Healthcare Management",
+            "Regulatory Compliance",
+            "NCCHC",
+            "Healthcare Administration",
+            "Correctional Health",
+            "Team Leadership",
+            "Budget Management",
+            "Quality Improvement",
+            "Patient Care"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Unknown",
+          "salaryRangeMinYearly": 60000,
+          "skillRequirements": [
+            "Strong management and leadership capabilities in healthcare administration.",
+            "Proficient in operations, planning, and organizational decision-making.",
+            "Ability to analyze budgets and contracts.",
+            "Knowledge of compliance with healthcare regulations and accreditation standards.",
+            "Effective communication and interpersonal skills for team collaboration."
+          ],
+          "salaryRangeMaxYearly": 90000
+        },
+        "locationCoordinates": {
+          "lon": -120.659615,
+          "lat": 35.2827525
+        },
+        "department": "Operations",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-04T09:53:50.696Z",
+        "_id": "6867a4aea85a44d414778a3a"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Public",
+          "teamSize": null,
+          "companyName": "City and County of San Francisco",
+          "rating": "3.9",
+          "photo": "https://media-rise-prod.s3.us-east-2.amazonaws.com/employers/64bc71cc597c742fcc24f550/photo.png",
+          "_id": "64bc71cc597c742fcc24f550",
+          "locationAddress": "San Francisco, CA",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "State & Regional Agencies",
+          "slug": "city-and-county-of-san-francisco"
+        },
+        "locationAddress": "Dr Carlton B Goodlett Pl, San Francisco, CA 94102, USA",
+        "title": "Clinical Psychologist - Citywide CCT 2574",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/city-and-county-of-san-francisco-clinical-psychologist-citywide-cct-2574-obsu",
+        "createdAt": "2025-07-04T09:50:08.218Z",
+        "skills_suggest": [
+          "Knowledge of principles of clinical psychology and psychometric testing.",
+          "Proficiency in psychotherapeutic methods for children and adults with mental health and substance use disorders.",
+          "Ability to conduct evidence-based clinical practices and prepare professional psychological reports.",
+          "Strong communication and collaboration skills with multidisciplinary teams and community providers.",
+          "Competence in culturally sensitive and trauma-informed care delivery."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "San Francisco Department of Public Health is hiring a licensed Clinical Psychologist to provide clinical evaluations, psychotherapy, and psychological consultation for community members.",
+          "keywords": [
+            "Clinical Psychologist",
+            "Psychotherapy",
+            "Psychological Testing",
+            "California Psychologist License",
+            "Mental Health",
+            "Substance Use Disorders",
+            "Public Health",
+            "Trauma-Informed Care",
+            "Bilingual",
+            "Supervision",
+            "Diagnostic Interviewing",
+            "Psychology Internship"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Onsite",
+          "salaryRangeMinYearly": 129038,
+          "skillRequirements": [
+            "Knowledge of principles of clinical psychology and psychometric testing.",
+            "Proficiency in psychotherapeutic methods for children and adults with mental health and substance use disorders.",
+            "Ability to conduct evidence-based clinical practices and prepare professional psychological reports.",
+            "Strong communication and collaboration skills with multidisciplinary teams and community providers.",
+            "Competence in culturally sensitive and trauma-informed care delivery."
+          ],
+          "salaryRangeMaxYearly": 156754
+        },
+        "locationCoordinates": {
+          "lon": 15.844498,
+          "lat": 53.787713
+        },
+        "department": "Education",
+        "seniority": "Mid-Level",
+        "updatedAt": "2025-07-04T09:50:08.218Z",
+        "_id": "6867a3d0a85a44d41476cc92"
+      },
+      {
+        "owner": {
+          "benefits": {
+            "benefits": [],
+            "title": ""
+          },
+          "funding": "Other",
+          "companyName": "VCA",
+          "rating": 3.1,
+          "evaluatedSize": null,
+          "photo": "https://media.glassdoor.com/sqls/2106/vca-squareLogo-1642201462080.png",
+          "locationAddress": "Los Angeles, CA",
+          "teamSize": 10001,
+          "_id": "67ea3b80366ac46294626768",
+          "locationCoordinates": null,
+          "isClaimed": false,
+          "sector": "Pet Care & Veterinary",
+          "slug": "vca"
+        },
+        "locationAddress": "New York, NY",
+        "title": "Director, IT Program Management (Loveland, CO, Fountain Valley, CA, NYC; Hybrid)",
+        "type": "Hybrid",
+        "url": "https://app.joinrise.co/jobs/vca-director-it-program-management-loveland-co-fountain-valley-ca-nyc-hybrid-d163",
+        "createdAt": "2025-07-04T09:50:05.214Z",
+        "skills_suggest": [
+          "Strong multi-tasking abilities and analytical thinking.",
+          "Strategic perspective with focus on project success.",
+          "Knowledge of industry and process standards including Six Sigma.",
+          "Exceptional verbal and written communication skills in English.",
+          "Organizational ability to systematize and resolve complexity.",
+          "Effective problem-solving skills and decisiveness.",
+          "Proficient computer skills including MS Word, Excel, Access, Outlook.",
+          "Proven leadership and management skills including coaching and mentoring."
+        ],
+        "descriptionBreakdown": {
+          "oneSentenceJobSummary": "Lead global IT program management initiatives at Antech to drive innovative veterinary diagnostic technologies as Director of IT Program Management in a hybrid setting.",
+          "keywords": [
+            "IT Program Management",
+            "Global PMO",
+            "Project Management",
+            "Leadership",
+            "Veterinary Diagnostics",
+            "Change Management",
+            "Budgeting",
+            "Cross-functional Teams",
+            "Hybrid Work",
+            "International Projects"
+          ],
+          "employmentType": "Full-time",
+          "workModel": "Hybrid",
+          "salaryRangeMinYearly": 172000,
+          "skillRequirements": [
+            "Strong multi-tasking abilities and analytical thinking.",
+            "Strategic perspective with focus on project success.",
+            "Knowledge of industry and process standards including Six Sigma.",
+            "Exceptional verbal and written communication skills in English.",
+            "Organizational ability to systematize and resolve complexity.",
+            "Effective problem-solving skills and decisiveness.",
+            "Proficient computer skills including MS Word, Excel, Access, Outlook.",
+            "Proven leadership and management skills including coaching and mentoring."
+          ],
+          "salaryRangeMaxYearly": 215000
+        },
+        "locationCoordinates": {
+          "lon": -74.0060152,
+          "lat": 40.7127281
+        },
+        "department": "Program and Project Management",
+        "seniority": "Director / Expert",
+        "updatedAt": "2025-07-04T09:50:05.214Z",
+        "_id": "6867a3cda85a44d41476cc2b"
+      }
+    ]
+  }
+}
